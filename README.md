@@ -55,7 +55,9 @@ Goenka = Gô-en-ka
 
 ## 4. Chạy trên Google Colab
 
-1. Chép cả thư mục `gode` lên Google Drive, vào **My Drive/gode**.
+1. Tải bản mới nhất ở trang [Releases](https://github.com/rilwis/gode/releases): bấm **Source code (zip)**, rồi giải nén.
+   - Thư mục giải nén ra có tên kèm số phiên bản, ví dụ `gode-1.0.0`. **Đổi tên thư mục này thành `gode`**, vì notebook tìm đúng thư mục **My Drive/gode**.
+   - Chép cả thư mục `gode` lên Google Drive, vào **My Drive/gode**.
 2. Bỏ các file `.docx` vào `gode/input/`.
 3. Mở [colab.research.google.com](https://colab.research.google.com). Vào **File → Open notebook → Upload** và chọn file `colab.ipynb`.
 4. Chọn **Runtime → Change runtime type → L4 GPU**. T4 cũng chạy được nhưng chậm hơn. Không chọn TPU, vì chương trình không chạy được trên TPU.
